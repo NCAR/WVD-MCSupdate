@@ -20,7 +20,7 @@ Laser Temperatures; Laser Wavelengths; Etalon Temperatures; Laser Seed Power;;
 ### to use for the wavemeter (see TypeDef_WavemeterSwitchType.ctl for details), 6) the
 ### time between locking steps in seconds, and 7) The wave meter offset in nanometers.
 Misc;; 
-15; 1000; 1; 0; 9; 3; 0.00021;;
+15; 1000; 1; 0; 9; 3; 0.00029;;
 
 ### The type of laser that is being used. This corresponds to the type definition
 ### TypeDef_LaserTypes.ctl. Note locking and scanning definitions are referenced to this
@@ -31,7 +31,7 @@ Laser Types;;
 ### The exact desired wavelengths of the lasers in nanometers (note that the wavelength
 ### is in vacuum).
 Wavelength;;
-828.20000;828.29915;769.8991;770.1085;;
+828.19700;828.29615;769.8991;770.1085;;
 
 ### The tolerance allowed for locking, i.e. how far off can the lasers be before the
 ### locking program attempts to lock them in nanometers.
@@ -40,7 +40,7 @@ Tolerance;;
 
 ### The desired starting temperature of the lasers, in degrees Celsius.
 Temperature;;
-29.632000;14.3255000;11.593000;15.885000;;
+29.477;14.1705;11.503;15.778000;;
 
 ### The current that the diode controller should use, in milliamps.
 Current;;
@@ -109,7 +109,7 @@ Etalon Types;;
 
 ### The desired temperatures of the etalons in degrees Celsius.
 Etalon Temperature;;
-40.3;44.4;;
+40.1;44.0;;
 
 ### This is a boolean operator to tell the program whether to turn the TEC's on or off
 ### (1: on and 0: off).
@@ -152,7 +152,7 @@ Wavemeter Comm Port;;
 ### The temperature tolerance with which to scan the original temperature. For example
 ### if the value is 1, the scan will run from the original temp +- 1 degree Celcius.
 Laser Scan Limits;;
-0.12;0.375;0.375;0.375;0.375;;
+0.375;0.375;0.375;0.375;0.12;;
 Etalon Scan Limits;;
 0;0;0;0;0;;
 
@@ -164,7 +164,7 @@ Etalon Scan Steps;;
 
 ### The array location of the desired laser or etalon to scan.
 Laser To Scan;;
-3;3;2;1;0;;
+2;3;1;0;3;;
 Etalon To Scan;;
 1;1;1;0;0;;
 
