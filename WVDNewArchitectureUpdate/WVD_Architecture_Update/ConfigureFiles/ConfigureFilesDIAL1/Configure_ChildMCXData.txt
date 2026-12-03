@@ -18,8 +18,8 @@ Program Constants;;
 ### TypeDef_MCSPhotonCountingMap.ctl.
 Data Hardware Connectivity;;
  2;12;10; 4;16;14;
-23;32;29;26;38;35;
 22;31;28;25;37;34;
+23;32;29;26;38;35;
 24;33;30;27;39;36;;
 
 ### Where each power channel is plugged in. Note that this is in 4 rows to correspond
@@ -104,10 +104,10 @@ Receiver Scan ns Per Bin;;
 ### Number of shots for the MCS to integrate. The valid range is 1-32767. Numbers 
 ### outside this range will be set to 14000. Non-integrer numbers will be rounded. 
 Shots Per Profile;;
-10500;10500;10500;
-10500;10500;10500;
-10500;10500;10500;
-10500;10500;10500;
+3500;3500;3500;
+3500;3500;3500;
+3500;3500;3500;
+3500;3500;3500;;
 Receiver Scan Shots Per Profile;;
 7000;7000;7000;
 7000;7000;7000;
