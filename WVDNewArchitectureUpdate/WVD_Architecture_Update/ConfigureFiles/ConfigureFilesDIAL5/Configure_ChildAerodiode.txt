@@ -45,7 +45,7 @@ Laser Power;;
 ### of 250 mA, current setting needs to be in steps of 2.5. This is most important
 ### when running the Configure Receiver Scan program. 
 Current;;
-210;160;240;240;;
+190;160;240;240;;
 
 ### The offset of the Aerodiode pulsed or CW drive current in milliamps.
 Offset Current;;
@@ -96,7 +96,7 @@ Serial Number;;
 ### The current to drive each of the diodes at in units of milliamps. Note that the
 ### current has to be set as an integer percent of the maximum current.
 Scan Current;;
-100;82.5;65;62.5;;
+92.5;82.5;67.5;67.5;;
 
 ### File paths to the data logging locations for the Aerodiode controller. The order is
 ### 1) Where to write the raw data, 2) What base name to call the logging data files, 3) Where
