@@ -8,23 +8,23 @@ TCP Info;;
 
 ### Set point of AC imbedded in the HVAC system. Units are Farenheit.
 Cooling Setpoint;;
-79;;
+27;;
 
 ### Set point difference of AC and heat imbedded in the HVAC system. Units are Farenheit.
 Set Point Differential;;
-1.8;;
+1.0;;
 
 ###
 Set Point Aux;;
-105;;
+24;;
 
 ###
 Set Point Aux Differential;;
-3;;
+1.0;;
 
 ### Alarm temperatures [units are in Farenheit] for: 0) Min alarm 1) max alarm
 Alarm temperatures;;
-45;105;;
+7;41;;
 
 ### Temperature displayed on control unit. 0: Evaporator, 1: Condensor, 2: Disconnected
 Probe Displayed;;
@@ -35,7 +35,7 @@ Probe Displayed;;
 ### in seconds, 2) the number of measurments to save, 3) the number of variables
 ### to keep, and 4) HVAC unit (0: Celsius, 1:Fahrenheit).
 Child Variables;;
-10;2160;8;1;;
+10;2160;8;0;;
 
 ### File paths to the data storage and data logging locations and functions.
 FilePaths;;
